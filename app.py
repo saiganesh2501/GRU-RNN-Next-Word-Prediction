@@ -37,11 +37,12 @@ def predict_next_word(model,tokenizer,text,max_length_sequence):
     return None
 
 ## Streamlit app
-st.title("Next Word Prediction With LSTM And Early Stopping")
+st.title("Next Word Prediction With GRU RNN And Early Stopping")
 input_text=st.text_input("Enter the Text from Hamlet.txt")
 
 if st.button("Predict Next Word"):
     max_length_sequence=model.input_shape[1]+1
     next_word=predict_next_word(model,tokenizer,input_text,max_length_sequence)
     st.write(f"Input Text is: {input_text}")
+
     st.write(f"Predicted_Next_Word is: {next_word}")
