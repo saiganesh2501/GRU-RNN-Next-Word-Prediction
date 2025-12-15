@@ -1,0 +1,10 @@
+
+tensorflow
+streamlit
+numpy
+scikit-learn
+pandas
+nltk
+matplotlib
+tensorboard
+keras==2.15.0
